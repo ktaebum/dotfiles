@@ -52,8 +52,20 @@ vim.g.trouble_lualine = true
 -- clipboard
 if vim.uv.os_uname().sysname == "Linux" then
   vim.g.clipboard = "osc52"
+  vim.opt.clipboard = ""
+
+  vim.api.nvim_create_autocmd("TextYankPost", {
+    callback = function()
+      if vim.v.event.operator == "y" then
+        require("vim.ui.clipboard.osc52").copy("+")(
+          vim.v.event.regcontents
+        )
+      end
+    end,
+  })
+else
+  vim.opt.clipboard = "unnamedplus"
 end
-vim.opt.clipboard = "unnamedplus"
 
 local opt = vim.opt
 
