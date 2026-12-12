@@ -57,9 +57,7 @@ if vim.uv.os_uname().sysname == "Linux" then
   vim.api.nvim_create_autocmd("TextYankPost", {
     callback = function()
       if vim.v.event.operator == "y" then
-        require("vim.ui.clipboard.osc52").copy("+")(
-          vim.v.event.regcontents
-        )
+        require("vim.ui.clipboard.osc52").copy("+")(vim.v.event.regcontents)
       end
     end,
   })
@@ -73,7 +71,7 @@ opt.autowrite = true -- Enable auto write
 opt.completeopt = "menu,menuone,noselect"
 opt.conceallevel = 2 -- Hide * markup for bold and italic, but not markers with substitutions
 opt.confirm = true -- Confirm to save changes before exiting modified buffer
-opt.cursorline = true -- Enable highlighting of the current line
+opt.cursorline = false -- Enable highlighting of the current line
 opt.expandtab = true -- Use spaces instead of tabs
 opt.fillchars = {
   foldopen = "",
@@ -98,7 +96,7 @@ opt.mouse = "a" -- Enable mouse mode
 opt.number = true -- Print line number
 opt.pumblend = 10 -- Popup blend
 opt.pumheight = 10 -- Maximum number of entries in a popup
-opt.relativenumber = true -- Relative line numbers
+opt.relativenumber = false -- Relative line numbers
 opt.ruler = false -- Disable the default ruler
 opt.scrolloff = 4 -- Lines of context
 opt.sessionoptions =

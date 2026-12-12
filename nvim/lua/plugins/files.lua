@@ -41,7 +41,7 @@ return {
           hide_dotfiles = true,
           hide_gitignored = false,
         },
-      }
+      },
     },
   },
   {
@@ -97,6 +97,9 @@ return {
         enabled = true,
         show_scores = true,
       },
+      preview = {
+        enabled = false,
+      },
     },
     lazy = false, -- the plugin lazy-initialises itself
     keys = {
@@ -117,7 +120,10 @@ return {
       {
         "fz",
         function()
-          require("configs.fff_picker").open("live_grep", { grep = { modes = { "fuzzy", "plain" } } })
+          require("configs.fff_picker").open(
+            "live_grep",
+            { grep = { modes = { "fuzzy", "plain" } } }
+          )
         end,
         desc = "Live fffuzy grep",
       },
