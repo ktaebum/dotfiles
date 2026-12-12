@@ -861,7 +861,7 @@ return {
         },
       })
       -- setup must be called before loading
-      vim.cmd([[colorscheme catppuccin]])
+      -- vim.cmd([[colorscheme catppuccin]])
     end,
   },
   {
@@ -945,10 +945,13 @@ return {
         inverse = true, -- invert background for search, diffs, statuslines and errors
         contrast = "", -- can be "hard", "soft" or empty string
         palette_overrides = {},
-        overrides = {},
+        overrides = {
+          NormalNC = { bg = "#1d2021" },
+        },
         dim_inactive = true,
         transparent_mode = false,
       })
+      vim.cmd([[colorscheme gruvbox]])
     end,
   },
   {

@@ -1,10 +1,10 @@
 onboarding = false
 
 [theme]
-name = "catppuccin"
-auto_switch = true
-light_name = "catppuccin-latte"
-dark_name = "catppuccin"
+name = "gruvbox"
+# auto_switch = true
+# light_name = "catppuccin-latte"
+# dark_name = "catppuccin"
 
 # monokai
 # [theme.custom]
@@ -38,16 +38,16 @@ dark_name = "catppuccin"
 # peach = "#FD971F"
 
 # papercolor
-[theme.custom]
-sidebar_bg = "#e8e8e8"
-active_row_bg = "#d0d0d0"
-accent = "#d70087"
-surface0 = "#c6c6c6"
-surface1 = "#bcbcbc"
-overlay0 = "#a8a8a8"
-overlay1 = "#949494"
-panel_bg = "#e8e8e8"
-text = "#444444"
+# [theme.custom]
+# sidebar_bg = "#e8e8e8"
+# active_row_bg = "#d0d0d0"
+# accent = "#d70087"
+# surface0 = "#c6c6c6"
+# surface1 = "#bcbcbc"
+# overlay0 = "#a8a8a8"
+# overlay1 = "#949494"
+# panel_bg = "#e8e8e8"
+# text = "#444444"
 
 [ui]
 sidebar_start_collapsed = true
