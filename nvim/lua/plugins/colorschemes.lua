@@ -947,6 +947,8 @@ return {
         palette_overrides = {},
         overrides = {
           NormalNC = { bg = "#1d2021" },
+          ["@module.cpp"] = { link = "GruvboxAqua" },
+          ["@lsp.type.namespace.cpp"] = { link = "GruvboxAqua" },
         },
         dim_inactive = true,
         transparent_mode = false,
