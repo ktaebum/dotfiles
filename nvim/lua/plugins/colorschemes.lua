@@ -861,7 +861,7 @@ return {
         },
       })
       -- setup must be called before loading
-      -- vim.cmd([[colorscheme catppuccin]])
+      vim.cmd([[colorscheme catppuccin]])
     end,
   },
   {
@@ -956,7 +956,7 @@ return {
         dim_inactive = true,
         transparent_mode = false,
       })
-      vim.cmd([[colorscheme gruvbox]])
+      -- vim.cmd([[colorscheme gruvbox]])
     end,
   },
   {
