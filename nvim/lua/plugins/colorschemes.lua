@@ -943,10 +943,11 @@ return {
         invert_signs = false,
         invert_tabline = false,
         inverse = true, -- invert background for search, diffs, statuslines and errors
-        contrast = "", -- can be "hard", "soft" or empty string
+        contrast = "hard", -- can be "hard", "soft" or empty string
         palette_overrides = {},
         overrides = {
-          -- NormalNC = { bg = "#1d2021" },
+          NormalNC = { bg = "#efebcf" },  -- light hard
+          -- NormalNC = { bg = "#1d2021" },  -- dark
           TroubleNormal = { link = "Normal" },
           TroubleNormalNC = { link = "Normal" },
           ["@module.cpp"] = { link = "GruvboxAqua" },
