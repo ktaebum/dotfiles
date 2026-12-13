@@ -946,7 +946,9 @@ return {
         contrast = "", -- can be "hard", "soft" or empty string
         palette_overrides = {},
         overrides = {
-          NormalNC = { bg = "#1d2021" },
+          -- NormalNC = { bg = "#1d2021" },
+          TroubleNormal = { link = "Normal" },
+          TroubleNormalNC = { link = "Normal" },
           ["@module.cpp"] = { link = "GruvboxAqua" },
           ["@lsp.type.namespace.cpp"] = { link = "GruvboxAqua" },
         },
