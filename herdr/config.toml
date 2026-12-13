@@ -2,7 +2,7 @@ onboarding = false
 
 [theme]
 name = "gruvbox"
-# auto_switch = true
+auto_switch = true
 # light_name = "catppuccin-latte"
 # dark_name = "catppuccin"
 
