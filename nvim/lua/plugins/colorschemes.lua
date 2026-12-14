@@ -28,16 +28,16 @@ return {
         sidebars = { "qf", "help" }, -- Set a darker background on sidebar-like windows. For example: `["qf", "vista_kind", "terminal", "packer"]`
         day_brightness = 0.2, -- Adjusts the brightness of the colors of the **Day** style. Number between 0 and 1, from dull to vibrant colors
         hide_inactive_statusline = true, -- Enabling this option, will hide inactive statuslines and replace them with a thin border instead. Should work with the standard **StatusLine** and **LuaLine**.
-        dim_inactive = false, -- dims inactive windows
+        dim_inactive = true, -- dims inactive windows
         lualine_bold = true, -- When `true`, section headers in the lualine theme will be bold
 
         --- You can override specific color groups to use other groups or a hex color
         --- function will be called with a ColorScheme table
         ---@param colors ColorScheme
         on_colors = function(c)
-          -- local old_bg = c.bg
-          -- c.bg = "#e6e7ec"
-          -- c.bg_dark = old_bg
+          local old_bg = c.bg
+          c.bg = "#e6e7ec"
+          c.bg_dark = old_bg
         end,
 
         --- You can override specific highlights to use other groups or a hex color
