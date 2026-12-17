@@ -180,7 +180,12 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
-# opencode
-export PATH=$HOME/.opencode/bin:$PATH
+htmlview() {
+  local file="${1:-index.html}"
+  echo "http://127.0.0.1:8765/$(basename "$file")"
+  python3 -m http.server 8765 \
+    --bind 127.0.0.1 \
+    --directory "$(dirname "$file")"
+}
 
 eval "$(starship init zsh)"
